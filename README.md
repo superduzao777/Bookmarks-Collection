@@ -2,15 +2,6 @@
 # 📚 Bookmarks Collection
 Uma coleção organizada de recursos, ferramentas e referências úteis para desenvolvimento web, principalmente focado em Laravel, Vue.js, e tecnologias relacionadas.
 
-## 📑 Índice
-
-- [Ferramentas de Desenvolvimento](#-ferramentas-de-desenvolvimento)
-- [Tutoriais e Links Úteis](#-tutoriais-e-links-úteis)
-- [Leitura e Aprendizado](#-leitura-e-aprendizado)
-- [Outros Recursos](#-outros-recursos)
-
----
-
 ## 🛠️ Ferramentas de Desenvolvimento
 
 ### Utilitários
